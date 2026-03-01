@@ -1,0 +1,77 @@
+/* ===================================
+   Shop Showcase Section
+   =================================== */
+.shop-showcase {
+    padding: 0;
+    /* Full width, no padding */
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+    margin-bottom: var(--spacing-xl);
+}
+
+.container-fluid {
+    width: 100%;
+    padding: 0;
+}
+
+.shop-image-wrapper {
+    position: relative;
+    width: 100%;
+    height: auto;
+    /* Allow natural height */
+    min-height: auto;
+    /* Remove minimum height constraint */
+    overflow: hidden;
+}
+
+.shop-full-image {
+    width: 100%;
+    height: auto;
+    /* Natural height */
+    display: block;
+    /* Remove inline spacing */
+    transition: transform 1.5s ease;
+}
+
+.shop-image-wrapper:hover .shop-full-image {
+    transform: scale(1.05);
+}
+
+.shop-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.9), transparent);
+    padding: var(--spacing-2xl) var(--spacing-lg);
+    color: white;
+    text-align: left;
+}
+
+.shop-overlay h2 {
+    color: white;
+    font-size: 3rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    margin-bottom: var(--spacing-xs);
+}
+
+.shop-overlay p {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 0.2em;
+    margin: 0;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .shop-image-wrapper {
+        height: auto;
+    }
+
+    .shop-overlay h2 {
+        font-size: 1.8rem;
+    }
+}
